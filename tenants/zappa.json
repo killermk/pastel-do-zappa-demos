@@ -28,7 +28,8 @@
     "mark": "Z",
     "rating": 4.8,
     "reviews": 347,
-    "publicNote": "Endereço, telefone, nota e horário são dados públicos do estabelecimento, conferidos em dezembro de 2026. Cardápio e preços são demonstrativos."
+    "publicNote": "Endereço, telefone, nota e horário são dados públicos do estabelecimento, conferidos em dezembro de 2026. Cardápio e preços são demonstrativos.",
+    "orderPrefix": "ZP"
   },
   "seo": {
     "title": "Pastel do Zappa · pastel de feira em Guaratinguetá",
@@ -132,35 +133,60 @@
         "name": "Pedregulho",
         "fee": 5,
         "eta": 32,
-        "min": 25
+        "min": 25,
+        "coords": [
+          -22.801145,
+          -45.198541
+        ],
+        "radius": 280
       },
       {
         "id": "centro",
         "name": "Centro",
         "fee": 7,
         "eta": 38,
-        "min": 30
+        "min": 30,
+        "coords": [
+          -22.797345,
+          -45.199741
+        ],
+        "radius": 320
       },
       {
         "id": "vila-brasil",
         "name": "Vila Brasil",
         "fee": 8,
         "eta": 42,
-        "min": 35
+        "min": 35,
+        "coords": [
+          -22.804345,
+          -45.193341
+        ],
+        "radius": 360
       },
       {
         "id": "sao-benedito",
         "name": "São Benedito",
         "fee": 9,
         "eta": 45,
-        "min": 35
+        "min": 35,
+        "coords": [
+          -22.795645,
+          -45.206041
+        ],
+        "radius": 400
       },
       {
         "id": "jardim-do-vale",
         "name": "Jardim do Vale",
         "fee": 10,
         "eta": 48,
-        "min": 40
+        "min": 40,
+        "coords": [
+          -22.808345,
+          -45.194741
+        ],
+        "radius": 440
       }
     ],
     "tables": [
@@ -204,19 +230,7 @@
         "seats": 2,
         "area": "balcão"
       }
-    ],
-    "printer": {
-      "model": "Perto PRT-300",
-      "connection": "USB / ESC-POS",
-      "status": "homologada",
-      "note": "Testada com Chrome no Windows. Reimpressão marcada em vermelho.",
-      "contingency": "Comanda manual numerada e conferência no KDS."
-    },
-    "kitchenDisplay": {
-      "model": "TV 43\" + Chrome",
-      "status": "homologado",
-      "note": "Somente leitura e toque no controle remoto; sem teclado na cozinha."
-    }
+    ]
   },
   "menu": {
     "categories": [
@@ -272,7 +286,7 @@
           "ovo",
           "leite"
         ],
-        "image": "assets/img/produto-cesta.webp",
+        "image": "assets/img/produto-carne.webp",
         "sizes": [
           {
             "id": "inteiro",
@@ -306,8 +320,7 @@
           "Azeitona",
           "Cebola",
           "Ovo"
-        ],
-        "recipeId": "r-carne"
+        ]
       },
       {
         "id": "queijo",
@@ -354,8 +367,7 @@
         ],
         "removable": [
           "Orégano"
-        ],
-        "recipeId": "r-queijo"
+        ]
       },
       {
         "id": "frango-catupiry",
@@ -402,8 +414,7 @@
         ],
         "removable": [
           "Cheiro verde"
-        ],
-        "recipeId": "r-frango"
+        ]
       },
       {
         "id": "palmito",
@@ -444,8 +455,7 @@
         ],
         "removable": [
           "Limão"
-        ],
-        "recipeId": "r-palmito"
+        ]
       },
       {
         "id": "calabresa",
@@ -485,8 +495,7 @@
         ],
         "removable": [
           "Cebola"
-        ],
-        "recipeId": "r-calabresa"
+        ]
       },
       {
         "id": "camarao",
@@ -507,7 +516,7 @@
           "leite",
           "frutos do mar"
         ],
-        "image": "assets/img/produto-prato.webp",
+        "image": "assets/img/produto-camarao.webp",
         "sizes": [
           {
             "id": "inteiro",
@@ -524,8 +533,7 @@
         ],
         "removable": [
           "Cheiro verde"
-        ],
-        "recipeId": "r-camarao"
+        ]
       },
       {
         "id": "pizza",
@@ -567,8 +575,7 @@
         "removable": [
           "Tomate",
           "Orégano"
-        ],
-        "recipeId": "r-pizza"
+        ]
       },
       {
         "id": "romeu-julieta",
@@ -587,7 +594,7 @@
           "glúten",
           "leite"
         ],
-        "image": "assets/img/produto-cesta.webp",
+        "image": "assets/img/produto-doce.webp",
         "sizes": [
           {
             "id": "inteiro",
@@ -596,8 +603,7 @@
           }
         ],
         "extras": [],
-        "removable": [],
-        "recipeId": "r-romeu"
+        "removable": []
       },
       {
         "id": "banana-doce-leite",
@@ -616,7 +622,7 @@
           "glúten",
           "leite"
         ],
-        "image": "assets/img/produto-cesta.webp",
+        "image": "assets/img/produto-doce.webp",
         "sizes": [
           {
             "id": "inteiro",
@@ -627,8 +633,7 @@
         "extras": [],
         "removable": [
           "Canela"
-        ],
-        "recipeId": "r-banana"
+        ]
       },
       {
         "id": "combo-garagem",
@@ -649,7 +654,7 @@
           "leite",
           "ovo"
         ],
-        "image": "assets/img/produto-caldo.webp",
+        "image": "assets/img/galeria-2.webp",
         "sizes": [],
         "extras": [],
         "removable": [],
@@ -688,7 +693,7 @@
           "leite",
           "ovo"
         ],
-        "image": "assets/img/produto-caldo.webp",
+        "image": "assets/img/galeria-1.webp",
         "sizes": [],
         "extras": [],
         "removable": [],
@@ -726,8 +731,7 @@
         "extras": [],
         "removable": [
           "Alecrim"
-        ],
-        "recipeId": "r-batata"
+        ]
       },
       {
         "id": "mandioca",
@@ -746,8 +750,7 @@
         "image": "assets/img/produto-prato.webp",
         "sizes": [],
         "extras": [],
-        "removable": [],
-        "recipeId": "r-mandioca"
+        "removable": []
       },
       {
         "id": "caldo-cana",
@@ -778,8 +781,7 @@
         "extras": [],
         "removable": [
           "Gelo"
-        ],
-        "recipeId": "r-caldo"
+        ]
       },
       {
         "id": "laranjada",
@@ -797,8 +799,7 @@
         "image": "assets/img/produto-caldo.webp",
         "sizes": [],
         "extras": [],
-        "removable": [],
-        "recipeId": "r-laranja"
+        "removable": []
       },
       {
         "id": "refrigerante",
@@ -816,8 +817,7 @@
         "image": "assets/img/produto-caldo.webp",
         "sizes": [],
         "extras": [],
-        "removable": [],
-        "recipeId": "r-refri"
+        "removable": []
       },
       {
         "id": "agua",
@@ -835,869 +835,10 @@
         "image": "assets/img/produto-caldo.webp",
         "sizes": [],
         "extras": [],
-        "removable": [],
-        "recipeId": "r-agua"
+        "removable": []
       }
     ]
   },
-  "inventory": {
-    "suppliers": [
-      {
-        "id": "santa-rita",
-        "name": "Ferragem Santa Rita",
-        "category": "equipamentos e gás",
-        "phone": "+55 12 3132-0000",
-        "note": "Dados de demonstração"
-      },
-      {
-        "id": "hortifruti",
-        "name": "Hortifruti do Pedregulho",
-        "category": "hortifruti",
-        "phone": "+55 12 99999-0000",
-        "note": "Dados de demonstração"
-      },
-      {
-        "id": "distribuidora",
-        "name": "Distribuidora Vale",
-        "category": "secos e embalagens",
-        "phone": "+55 12 98888-0000",
-        "note": "Dados de demonstração"
-      }
-    ],
-    "ingredients": [
-      {
-        "id": "farinha",
-        "name": "Farinha de trigo",
-        "unit": "kg",
-        "stock": 18,
-        "reserved": 0,
-        "min": 8,
-        "avgCost": 6.5,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "queijo",
-        "name": "Mussarela",
-        "unit": "kg",
-        "stock": 3.4,
-        "reserved": 0,
-        "min": 4,
-        "avgCost": 42,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "carne",
-        "name": "Carne moída",
-        "unit": "kg",
-        "stock": 3.8,
-        "reserved": 0,
-        "min": 4,
-        "avgCost": 38,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "frango",
-        "name": "Frango desfiado",
-        "unit": "kg",
-        "stock": 2.4,
-        "reserved": 0,
-        "min": 2,
-        "avgCost": 32,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "catupiry",
-        "name": "Catupiry",
-        "unit": "kg",
-        "stock": 1.8,
-        "reserved": 0,
-        "min": 2,
-        "avgCost": 28,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "palmito",
-        "name": "Palmito",
-        "unit": "kg",
-        "stock": 1.1,
-        "reserved": 0,
-        "min": 1.5,
-        "avgCost": 55,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "calabresa",
-        "name": "Calabresa",
-        "unit": "kg",
-        "stock": 2.2,
-        "reserved": 0,
-        "min": 2,
-        "avgCost": 32,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "camarao",
-        "name": "Camarão",
-        "unit": "kg",
-        "stock": 0.7,
-        "reserved": 0,
-        "min": 1,
-        "avgCost": 120,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "presunto",
-        "name": "Presunto",
-        "unit": "kg",
-        "stock": 1.2,
-        "reserved": 0,
-        "min": 1,
-        "avgCost": 30,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "goiabada",
-        "name": "Goiabada",
-        "unit": "kg",
-        "stock": 1.1,
-        "reserved": 0,
-        "min": 1,
-        "avgCost": 18,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "banana",
-        "name": "Banana",
-        "unit": "un",
-        "stock": 26,
-        "reserved": 0,
-        "min": 12,
-        "avgCost": 1.2,
-        "supplierId": "hortifruti"
-      },
-      {
-        "id": "doce-leite",
-        "name": "Doce de leite",
-        "unit": "kg",
-        "stock": 1.2,
-        "reserved": 0,
-        "min": 1,
-        "avgCost": 24,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "azeitona",
-        "name": "Azeitona",
-        "unit": "kg",
-        "stock": 1.4,
-        "reserved": 0,
-        "min": 0.8,
-        "avgCost": 18,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "ovo",
-        "name": "Ovo",
-        "unit": "un",
-        "stock": 36,
-        "reserved": 0,
-        "min": 12,
-        "avgCost": 0.9,
-        "supplierId": "hortifruti"
-      },
-      {
-        "id": "cebola",
-        "name": "Cebola",
-        "unit": "kg",
-        "stock": 2.2,
-        "reserved": 0,
-        "min": 1,
-        "avgCost": 6,
-        "supplierId": "hortifruti"
-      },
-      {
-        "id": "tomate",
-        "name": "Tomate",
-        "unit": "kg",
-        "stock": 2.0,
-        "reserved": 0,
-        "min": 1,
-        "avgCost": 8,
-        "supplierId": "hortifruti"
-      },
-      {
-        "id": "oleo",
-        "name": "Óleo de fritura",
-        "unit": "l",
-        "stock": 8,
-        "reserved": 0,
-        "min": 6,
-        "avgCost": 12,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "gas",
-        "name": "Gás (botijão)",
-        "unit": "un",
-        "stock": 2,
-        "reserved": 0,
-        "min": 2,
-        "avgCost": 120,
-        "supplierId": "santa-rita"
-      },
-      {
-        "id": "embalagem",
-        "name": "Embalagem de papel",
-        "unit": "un",
-        "stock": 240,
-        "reserved": 0,
-        "min": 120,
-        "avgCost": 0.55,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "batata",
-        "name": "Batata",
-        "unit": "kg",
-        "stock": 3.4,
-        "reserved": 0,
-        "min": 3,
-        "avgCost": 12,
-        "supplierId": "hortifruti"
-      },
-      {
-        "id": "mandioca",
-        "name": "Mandioca",
-        "unit": "kg",
-        "stock": 3.0,
-        "reserved": 0,
-        "min": 3,
-        "avgCost": 9,
-        "supplierId": "hortifruti"
-      },
-      {
-        "id": "caldo-cana",
-        "name": "Caldo de cana",
-        "unit": "l",
-        "stock": 4.5,
-        "reserved": 0,
-        "min": 4,
-        "avgCost": 9,
-        "supplierId": "hortifruti"
-      },
-      {
-        "id": "laranja",
-        "name": "Laranja",
-        "unit": "kg",
-        "stock": 3.2,
-        "reserved": 0,
-        "min": 3,
-        "avgCost": 7,
-        "supplierId": "hortifruti"
-      },
-      {
-        "id": "refrigerante",
-        "name": "Refrigerante",
-        "unit": "un",
-        "stock": 22,
-        "reserved": 0,
-        "min": 12,
-        "avgCost": 3.2,
-        "supplierId": "distribuidora"
-      },
-      {
-        "id": "agua",
-        "name": "Água mineral",
-        "unit": "un",
-        "stock": 30,
-        "reserved": 0,
-        "min": 12,
-        "avgCost": 1.2,
-        "supplierId": "distribuidora"
-      }
-    ],
-    "recipes": [
-      {
-        "id": "r-carne",
-        "itemId": "zappa-carne",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "farinha",
-            "qty": 0.12
-          },
-          {
-            "ingredientId": "carne",
-            "qty": 0.09
-          },
-          {
-            "ingredientId": "queijo",
-            "qty": 0.02
-          },
-          {
-            "ingredientId": "azeitona",
-            "qty": 0.01
-          },
-          {
-            "ingredientId": "ovo",
-            "qty": 0.2
-          },
-          {
-            "ingredientId": "cebola",
-            "qty": 0.01
-          },
-          {
-            "ingredientId": "oleo",
-            "qty": 0.03
-          },
-          {
-            "ingredientId": "embalagem",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-queijo",
-        "itemId": "queijo",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "farinha",
-            "qty": 0.12
-          },
-          {
-            "ingredientId": "queijo",
-            "qty": 0.1
-          },
-          {
-            "ingredientId": "oleo",
-            "qty": 0.03
-          },
-          {
-            "ingredientId": "embalagem",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-frango",
-        "itemId": "frango-catupiry",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "farinha",
-            "qty": 0.12
-          },
-          {
-            "ingredientId": "frango",
-            "qty": 0.1
-          },
-          {
-            "ingredientId": "catupiry",
-            "qty": 0.03
-          },
-          {
-            "ingredientId": "queijo",
-            "qty": 0.02
-          },
-          {
-            "ingredientId": "oleo",
-            "qty": 0.03
-          },
-          {
-            "ingredientId": "embalagem",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-palmito",
-        "itemId": "palmito",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "farinha",
-            "qty": 0.12
-          },
-          {
-            "ingredientId": "palmito",
-            "qty": 0.1
-          },
-          {
-            "ingredientId": "queijo",
-            "qty": 0.02
-          },
-          {
-            "ingredientId": "oleo",
-            "qty": 0.03
-          },
-          {
-            "ingredientId": "embalagem",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-calabresa",
-        "itemId": "calabresa",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "farinha",
-            "qty": 0.12
-          },
-          {
-            "ingredientId": "calabresa",
-            "qty": 0.1
-          },
-          {
-            "ingredientId": "cebola",
-            "qty": 0.02
-          },
-          {
-            "ingredientId": "queijo",
-            "qty": 0.02
-          },
-          {
-            "ingredientId": "oleo",
-            "qty": 0.03
-          },
-          {
-            "ingredientId": "embalagem",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-camarao",
-        "itemId": "camarao",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "farinha",
-            "qty": 0.12
-          },
-          {
-            "ingredientId": "camarao",
-            "qty": 0.1
-          },
-          {
-            "ingredientId": "queijo",
-            "qty": 0.03
-          },
-          {
-            "ingredientId": "catupiry",
-            "qty": 0.02
-          },
-          {
-            "ingredientId": "oleo",
-            "qty": 0.03
-          },
-          {
-            "ingredientId": "embalagem",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-pizza",
-        "itemId": "pizza",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "farinha",
-            "qty": 0.12
-          },
-          {
-            "ingredientId": "queijo",
-            "qty": 0.08
-          },
-          {
-            "ingredientId": "presunto",
-            "qty": 0.05
-          },
-          {
-            "ingredientId": "tomate",
-            "qty": 0.03
-          },
-          {
-            "ingredientId": "oleo",
-            "qty": 0.03
-          },
-          {
-            "ingredientId": "embalagem",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-romeu",
-        "itemId": "romeu-julieta",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "farinha",
-            "qty": 0.12
-          },
-          {
-            "ingredientId": "queijo",
-            "qty": 0.08
-          },
-          {
-            "ingredientId": "goiabada",
-            "qty": 0.06
-          },
-          {
-            "ingredientId": "oleo",
-            "qty": 0.03
-          },
-          {
-            "ingredientId": "embalagem",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-banana",
-        "itemId": "banana-doce-leite",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "farinha",
-            "qty": 0.12
-          },
-          {
-            "ingredientId": "banana",
-            "qty": 1
-          },
-          {
-            "ingredientId": "doce-leite",
-            "qty": 0.06
-          },
-          {
-            "ingredientId": "oleo",
-            "qty": 0.03
-          },
-          {
-            "ingredientId": "embalagem",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-batata",
-        "itemId": "batata-rustica",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "batata",
-            "qty": 0.5
-          },
-          {
-            "ingredientId": "oleo",
-            "qty": 0.05
-          },
-          {
-            "ingredientId": "embalagem",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-mandioca",
-        "itemId": "mandioca",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "mandioca",
-            "qty": 0.5
-          },
-          {
-            "ingredientId": "oleo",
-            "qty": 0.04
-          },
-          {
-            "ingredientId": "embalagem",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-caldo",
-        "itemId": "caldo-cana",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "caldo-cana",
-            "qty": 0.3
-          },
-          {
-            "ingredientId": "embalagem",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-laranja",
-        "itemId": "laranjada",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "laranja",
-            "qty": 0.4
-          },
-          {
-            "ingredientId": "embalagem",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-refri",
-        "itemId": "refrigerante",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "refrigerante",
-            "qty": 1
-          }
-        ]
-      },
-      {
-        "id": "r-agua",
-        "itemId": "agua",
-        "yield": 1,
-        "components": [
-          {
-            "ingredientId": "agua",
-            "qty": 1
-          }
-        ]
-      }
-    ],
-    "movements": [
-      {
-        "id": "mv-seed-1",
-        "at": "2026-12-01T18:12:00-03:00",
-        "type": "entrada",
-        "ingredientId": "queijo",
-        "qty": 4,
-        "unitCost": 42,
-        "note": "Compra Distribuidora Vale · NF 1182",
-        "by": "Bia"
-      },
-      {
-        "id": "mv-seed-2",
-        "at": "2026-12-01T18:20:00-03:00",
-        "type": "entrada",
-        "ingredientId": "carne",
-        "qty": 5,
-        "unitCost": 38,
-        "note": "Compra Distribuidora Vale · NF 1182",
-        "by": "Bia"
-      },
-      {
-        "id": "mv-seed-3",
-        "at": "2026-12-01T20:45:00-03:00",
-        "type": "perda",
-        "ingredientId": "oleo",
-        "qty": 1.5,
-        "unitCost": 12,
-        "note": "Óleo descartado após o pico",
-        "by": "Ana"
-      }
-    ]
-  },
-  "customers": [
-    {
-      "id": "cus-marina",
-      "name": "Marina Alves",
-      "firstName": "Marina",
-      "phone": "(12) 99812-4477",
-      "whatsapp": "5512998124477",
-      "email": "marina.demo@example.com",
-      "birthday": "1994-03-18",
-      "address": {
-        "street": "R. das Acácias",
-        "number": "128",
-        "complement": "apto 32",
-        "district": "Pedregulho",
-        "city": "Guaratinguetá",
-        "zip": "12515-120"
-      },
-      "orders": 14,
-      "spent": 612.4,
-      "points": 412,
-      "pasteis": 138,
-      "stamps": 7,
-      "consent": {
-        "marketing": true,
-        "whatsapp": true,
-        "email": false
-      },
-      "createdAt": "2025-08-12T19:20:00-03:00",
-      "notes": "Sem cebola. Gosta de caldo de cana sem gelo."
-    },
-    {
-      "id": "cus-rafael",
-      "name": "Rafael Nunes",
-      "firstName": "Rafael",
-      "phone": "(12) 99741-2200",
-      "whatsapp": "5512997412200",
-      "email": "rafael.demo@example.com",
-      "address": {
-        "street": "R. São José",
-        "number": "45",
-        "complement": "",
-        "district": "Centro",
-        "city": "Guaratinguetá",
-        "zip": "12500-100"
-      },
-      "orders": 6,
-      "spent": 241.8,
-      "points": 188,
-      "pasteis": 52,
-      "stamps": 3,
-      "consent": {
-        "marketing": true,
-        "whatsapp": true,
-        "email": true
-      },
-      "createdAt": "2026-04-03T20:10:00-03:00",
-      "notes": ""
-    },
-    {
-      "id": "cus-juliana",
-      "name": "Juliana Prado",
-      "firstName": "Juliana",
-      "phone": "(12) 99633-8891",
-      "whatsapp": "5512996338891",
-      "email": "juliana.demo@example.com",
-      "address": {
-        "street": "Av. João Pessoa",
-        "number": "890",
-        "complement": "casa 2",
-        "district": "Vila Brasil",
-        "city": "Guaratinguetá",
-        "zip": "12505-000"
-      },
-      "orders": 9,
-      "spent": 388.2,
-      "points": 276,
-      "pasteis": 84,
-      "stamps": 5,
-      "consent": {
-        "marketing": false,
-        "whatsapp": true,
-        "email": false
-      },
-      "createdAt": "2025-11-22T18:40:00-03:00",
-      "notes": "Prefere retirada."
-    },
-    {
-      "id": "cus-pedro",
-      "name": "Pedro Salgado",
-      "firstName": "Pedro",
-      "phone": "(12) 99500-1122",
-      "whatsapp": "5512995001122",
-      "email": "pedro.demo@example.com",
-      "address": {
-        "street": "R. Tamandaré",
-        "number": "310",
-        "complement": "",
-        "district": "São Benedito",
-        "city": "Guaratinguetá",
-        "zip": "12502-080"
-      },
-      "orders": 4,
-      "spent": 154.6,
-      "points": 96,
-      "pasteis": 28,
-      "stamps": 2,
-      "consent": {
-        "marketing": true,
-        "whatsapp": false,
-        "email": false
-      },
-      "createdAt": "2026-09-14T21:05:00-03:00",
-      "notes": ""
-    }
-  ],
-  "staff": [
-    {
-      "id": "st-zappa",
-      "name": "Zappa",
-      "role": "Proprietário",
-      "initials": "Z",
-      "permissions": [
-        "tudo"
-      ],
-      "status": "ativo",
-      "note": "Aprova preços, despesas e reembolsos."
-    },
-    {
-      "id": "st-bia",
-      "name": "Bia Rocha",
-      "role": "Gerente",
-      "initials": "BR",
-      "permissions": [
-        "pedidos",
-        "cardapio",
-        "estoque",
-        "financeiro:ler",
-        "reembolsos"
-      ],
-      "status": "ativo",
-      "note": "Abre e fecha a operação."
-    },
-    {
-      "id": "st-emerson",
-      "name": "Emerson Lima",
-      "role": "Atendimento",
-      "initials": "EL",
-      "permissions": [
-        "pedidos",
-        "caixa",
-        "mesa"
-      ],
-      "status": "ativo",
-      "note": "Não vê custo nem margem."
-    },
-    {
-      "id": "st-ana",
-      "name": "Ana Paula",
-      "role": "Cozinha",
-      "initials": "AP",
-      "permissions": [
-        "cozinha",
-        "estoque:consumo"
-      ],
-      "status": "ativo",
-      "note": "Vê fila, insumos e ficha técnica."
-    },
-    {
-      "id": "st-ruan",
-      "name": "Ruan Martins",
-      "role": "Entregador",
-      "initials": "RM",
-      "permissions": [
-        "entregas"
-      ],
-      "status": "ativo",
-      "note": "Vê apenas endereço e telefone do pedido em rota."
-    },
-    {
-      "id": "st-diego",
-      "name": "Diego Alves",
-      "role": "Entregador",
-      "initials": "DA",
-      "permissions": [
-        "entregas"
-      ],
-      "status": "inativo",
-      "note": "Acesso revogado em 28/11/2026."
-    }
-  ],
   "coupons": [
     {
       "code": "ZAPPA10",
@@ -1892,188 +1033,6 @@
         "name": "Bia",
         "score": 402,
         "at": "2026-11-27T20:18:00-03:00"
-      }
-    ]
-  },
-  "marketing": {
-    "campaigns": [
-      {
-        "id": "cmp-aniversario",
-        "name": "Aniversário do mês",
-        "channel": "whatsapp",
-        "status": "ativa",
-        "audience": 128,
-        "sent": 96,
-        "opened": 71,
-        "converted": 18,
-        "revenue": 842.4,
-        "lastRun": "2026-11-25T10:00:00-03:00",
-        "rule": "Enviar 3 dias antes do aniversário, com cupom de R$ 10."
-      },
-      {
-        "id": "cmp-terca",
-        "name": "Terça do Zappa",
-        "channel": "whatsapp",
-        "status": "pausada",
-        "audience": 342,
-        "sent": 310,
-        "opened": 188,
-        "converted": 41,
-        "revenue": 1984.2,
-        "lastRun": "2026-11-18T16:00:00-03:00",
-        "rule": "Terça é dia fechado. A campanha só roda em feriados autorizados."
-      },
-      {
-        "id": "cmp-reativar",
-        "name": "Sentiu nossa falta",
-        "channel": "whatsapp",
-        "status": "ativa",
-        "audience": 74,
-        "sent": 54,
-        "opened": 33,
-        "converted": 9,
-        "revenue": 411.8,
-        "lastRun": "2026-11-28T15:00:00-03:00",
-        "rule": "Clientes sem pedido há 30 dias. Máximo 1 mensagem por mês."
-      }
-    ],
-    "abandoned": [
-      {
-        "id": "ab-1",
-        "customer": "Marina Alves",
-        "phone": "(12) 99812-4477",
-        "value": 48,
-        "items": "Zappa de Carne + Caldo de Cana",
-        "at": "2026-12-01T20:18:00-03:00",
-        "status": "aberto",
-        "channel": "site"
-      },
-      {
-        "id": "ab-2",
-        "customer": "Rafael Nunes",
-        "phone": "(12) 99741-2200",
-        "value": 72,
-        "items": "Combo Garagem + Batata Rústica",
-        "at": "2026-12-01T19:52:00-03:00",
-        "status": "aberto",
-        "channel": "site"
-      },
-      {
-        "id": "ab-3",
-        "customer": "Visitante",
-        "phone": "",
-        "value": 31,
-        "items": "Queijo & Orégano + Refrigerante",
-        "at": "2026-12-01T19:11:00-03:00",
-        "status": "aberto",
-        "channel": "site"
-      }
-    ],
-    "messages": [
-      {
-        "id": "msg-1",
-        "at": "2026-12-01T20:20:00-03:00",
-        "channel": "whatsapp",
-        "to": "Marina Alves",
-        "type": "carrinho",
-        "status": "entregue",
-        "text": "Marina, seu pastel ficou esperando. Finaliza em 2 minutos?"
-      },
-      {
-        "id": "msg-2",
-        "at": "2026-11-30T21:10:00-03:00",
-        "channel": "whatsapp",
-        "to": "Rafael Nunes",
-        "type": "transacional",
-        "status": "entregue",
-        "text": "Pedido ZP-1038 saiu para entrega. Código de confirmação: ****."
-      }
-    ],
-    "consent": {
-      "optIn": 388,
-      "optOut": 42,
-      "unknown": 112
-    }
-  },
-  "finance": {
-    "paymentFees": {
-      "pix": 0.0099,
-      "cartao": 0.0349,
-      "dinheiro": 0
-    },
-    "expenses": [
-      {
-        "id": "exp-1",
-        "at": "2026-12-01T17:40:00-03:00",
-        "category": "insumos",
-        "description": "Compra de queijo, carne e embalagens",
-        "amount": 486.3,
-        "status": "pago",
-        "by": "Bia"
-      },
-      {
-        "id": "exp-2",
-        "at": "2026-12-01T18:00:00-03:00",
-        "category": "energia",
-        "description": "Energia elétrica · estimativa do mês",
-        "amount": 118.4,
-        "status": "pago",
-        "by": "Zappa"
-      },
-      {
-        "id": "exp-3",
-        "at": "2026-11-30T19:20:00-03:00",
-        "category": "manutenção",
-        "description": "Troca do termostato da chapa",
-        "amount": 180,
-        "status": "pago",
-        "by": "Zappa"
-      },
-      {
-        "id": "exp-4",
-        "at": "2026-11-28T11:00:00-03:00",
-        "category": "marketing",
-        "description": "Impulsionamento do Instagram",
-        "amount": 90,
-        "status": "pago",
-        "by": "Bia"
-      }
-    ]
-  },
-  "logistics": {
-    "couriers": [
-      {
-        "id": "co-ruan",
-        "name": "Ruan Martins",
-        "vehicle": "moto",
-        "phone": "(12) 99700-3311",
-        "status": "online",
-        "zone": "Centro e Pedregulho",
-        "rating": 4.9,
-        "deliveries": 812,
-        "currentOrderId": null
-      },
-      {
-        "id": "co-ana",
-        "name": "Ana Paula",
-        "vehicle": "bike",
-        "phone": "(12) 99655-7711",
-        "status": "online",
-        "zone": "Pedregulho",
-        "rating": 4.8,
-        "deliveries": 214,
-        "currentOrderId": null
-      },
-      {
-        "id": "co-diego",
-        "name": "Diego Alves",
-        "vehicle": "moto",
-        "phone": "(12) 99544-8822",
-        "status": "offline",
-        "zone": "Vila Brasil",
-        "rating": 4.7,
-        "deliveries": 96,
-        "currentOrderId": null
       }
     ]
   },

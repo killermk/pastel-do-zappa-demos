@@ -29,7 +29,8 @@
     "rating": 4.7,
     "reviews": 96,
     "publicNote": "Nova vertical white-label: a mesma base atende empanadas assadas, sem fork de código. Marca e dados fictícios.",
-    "orderPrefix": "ES"
+    "orderPrefix": "ES",
+    "article": "da"
   },
   "seo": {
     "title": "Empanada da Serra · Empanadas assadas em Campos do Jordão",
@@ -653,7 +654,7 @@
         "id": "combo-familia",
         "name": "Combo Família",
         "category": "combos",
-        "desc": "Três Zappa de Carne + três Queijo & Orégano + quatro caldos de cana 300 ml.",
+        "desc": "Três Empanadas de Carne + três Queijo & Orégano + quatro caldos de cana 300 ml.",
         "price": 112,
         "compareAt": 131,
         "badge": "mesa cheia",
@@ -817,7 +818,7 @@
   },
   "coupons": [
     {
-      "code": "ZAPPA10",
+      "code": "SERRA10",
       "type": "percent",
       "value": 10,
       "min": 40,
@@ -867,7 +868,7 @@
     },
     {
       "id": "m-night",
-      "title": "Madrugada do Zappa",
+      "title": "Madrugada da Serra",
       "desc": "Peça depois das 22h em qualquer dia aberto.",
       "metric": "night",
       "goal": 1,
@@ -878,7 +879,7 @@
     },
     {
       "id": "m-game",
-      "title": "Corrida do Zappa",
+      "title": "Corrida da Serra",
       "desc": "Jogue uma rodada e marque pelo menos 300 pontos.",
       "metric": "game",
       "goal": 1,
@@ -914,7 +915,7 @@
     {
       "id": "rw-pastel",
       "title": "Pastel clássico grátis",
-      "desc": "Um Zappa de Carne ou Queijo & Orégano.",
+      "desc": "Uma Empanada de Carne ou Queijo & Orégano.",
       "cost": 250,
       "currency": "pasteis",
       "type": "product",

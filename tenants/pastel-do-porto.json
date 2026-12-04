@@ -29,7 +29,8 @@
     "rating": 4.9,
     "reviews": 218,
     "publicNote": "Segundo cliente white-label. Marca, endereço, contatos e cardápio são fictícios e servem apenas à demonstração.",
-    "orderPrefix": "PP"
+    "orderPrefix": "PP",
+    "article": "do"
   },
   "seo": {
     "title": "Pastel do Porto · Pastelaria de praia em Ubatuba",
@@ -829,7 +830,7 @@
   },
   "coupons": [
     {
-      "code": "ZAPPA10",
+      "code": "PORTO10",
       "type": "percent",
       "value": 10,
       "min": 40,
